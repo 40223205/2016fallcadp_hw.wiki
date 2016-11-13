@@ -19,7 +19,7 @@ Welcome to the 2016fallcadp_hw wiki!
    git pull origin gh-pages (推回去你git clone下來的資料夾)        
 
 
-## 組長更新子模組
+# 組長更新子模組
 
 1. git clone https://github.com/40223205/2016fallcadp_bg2.git g2 輸入git submodule init啟始子模組, 
    然後利用 git submodule update 取下子模組的對應版本資料 
@@ -27,3 +27,12 @@ Welcome to the 2016fallcadp_hw wiki!
    使用 git submodule foreach "(git checkout gh-pages; git pull)&"
 3. 當利用上述指令完成更新子模組的對應版本之後, 必須進行提交推送, 
    將改版資料送到遠端, 之後則透過 git submodule update --init --recursive 將此對應版本的子模組取到近端
+
+# Solvespace 繪製零件
+繪製零件:http://solvespace.com/bracket.pl 
+Solvespace:https://vimeo.com/188134062
+OnShape:https://vimeo.com/189767174
+練習 2D 繪圖:http://solvespace.com/2d.pl
+Solvespace:https://vimeo.com/191365819
+
+
