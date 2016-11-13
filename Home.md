@@ -7,12 +7,12 @@ Welcome to the 2016fallcadp_hw wiki!
    * 組長:40223205
    * 組員:40223206、40423225、40423231、40423240、40423250
 2. git clone https://github.com/40223205/2016fallcadp_bg2.git g2
-   * (_g2_為資料夾ID可以隨便取名或者不取那資料就會存放到_2016fallcadp_bg2_)
-   * 進入到g2 輸入 git branch 確認分支是否在gh-pages
+   (_g2_為資料夾ID可以隨便取名或者不取那資料就會存放到_2016fallcadp_bg2_)
+   進入到g2 輸入 git branch 確認分支是否在gh-pages
 3. 在g2 的資料夾下輸入 git submodule add -b gh-pages [https://github.com/40223205/2016fallcadp_hw.git]*(https://github.com/40223205/2016fallcadp_hw.git) 40223205
-   * 將40223205的資料加為子模組，以此類推
+   將40223205的資料加為子模組，以此類推
 4. 將全部組員加入後，即可推回去
-   * 推回去的子模組會綁定版本
+   推回去的子模組會綁定版本
  
    * git add -A  (任所有的..)
    * git commit -m"AA"(AA位置可以打你的標籤)
