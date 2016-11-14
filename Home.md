@@ -17,7 +17,7 @@ Welcome to the 2016fallcadp_hw wiki!
  
    * git add -A  (任所有的..)
    * git commit -m"AA"(AA位置可以打你的標籤)
-   * git pull origin gh-pages (提交推送)        
+   * git push origin gh-pages (提交推送)        
 
 
 # 組長更新子模組
