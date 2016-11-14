@@ -9,14 +9,15 @@ Welcome to the 2016fallcadp_hw wiki!
 2. git clone https://github.com/40223205/2016fallcadp_bg2.git g2
    (_g2_為資料夾ID可以隨便取名或者不取那資料就會存放到_2016fallcadp_bg2_)
    進入到g2 輸入 git branch 確認分支是否在gh-pages
-3. 在g2 的資料夾下輸入 git submodule add -b gh-pages [https://github.com/40223205/2016fallcadp_hw.git]*(https://github.com/40223205/2016fallcadp_hw.git) 40223205
+3. 在g2 的資料夾下輸入 git submodule add -b gh-pages [https://github.com/40223205/2016fallcadp_hw.git]   
+(https://github.com/40223205/2016fallcadp_hw.git) 40223205
    將40223205的資料加為子模組，以此類推
 4. 將全部組員加入後，即可推回去
    推回去的子模組會綁定版本
  
    * git add -A  (任所有的..)
    * git commit -m"AA"(AA位置可以打你的標籤)
-   * git pull origin gh-pages (推回去你git clone下來的資料夾)        
+   * git pull origin gh-pages (提交推送)        
 
 
 # 組長更新子模組
@@ -29,10 +30,11 @@ Welcome to the 2016fallcadp_hw wiki!
    將改版資料送到遠端, 之後則透過 git submodule update --init --recursive 將此對應版本的子模組取到近端
 
 # Solvespace 繪製零件
-* 繪製零件:http://solvespace.com/bracket.pl 
+### 繪製零件:http://solvespace.com/bracket.pl 
 * Solvespace:https://vimeo.com/188134062
 * OnShape:https://vimeo.com/189767174
-* 練習 2D 繪圖:http://solvespace.com/2d.pl
+### 練習 2D 繪圖:http://solvespace.com/2d.pl
 * Solvespace:https://vimeo.com/191365819
+* OnShape:https://vimeo.com/191464379
 
 
